@@ -1,0 +1,8 @@
+method,common_people,links_claimed,links_correct,recall_pct,precision_pct
+SHA-256,3000,3000,3000,100.0,100.0
+"HMAC, shared key",3000,3000,3000,100.0,100.0
+"HMAC, per-dataset key",3000,0,0,0.0,
+"AES-GCM, random nonce",3000,0,0,0.0,
+"FF1, same tweak",3000,3000,3000,100.0,100.0
+"FF1 mode A, per-dataset tweak",3000,0,0,0.0,
+"FF1 mode B, per-dataset tweak",3000,0,0,0.0,

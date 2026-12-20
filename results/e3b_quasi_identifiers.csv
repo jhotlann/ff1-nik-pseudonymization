@@ -1,0 +1,4 @@
+columns,common_people,links_claimed,links_correct,recall_pct,precision_pct
+full birth date + sex + region,3000,2998,2976,99.2,99.26617745163442
+birth year + sex + region,3000,724,198,6.6,27.34806629834254
+birth year + sex,3000,0,0,0.0,

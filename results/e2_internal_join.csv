@@ -1,0 +1,15 @@
+method,dataset,detail_rows,joined_correctly,pct
+SHA-256,RS_A,24982,24982,100.0
+SHA-256,KAMPUS_B,25015,25015,100.0
+"HMAC, shared key",RS_A,24982,24982,100.0
+"HMAC, shared key",KAMPUS_B,25015,25015,100.0
+"HMAC, per-dataset key",RS_A,24982,24982,100.0
+"HMAC, per-dataset key",KAMPUS_B,25015,25015,100.0
+"AES-GCM, random nonce",RS_A,24982,0,0.0
+"AES-GCM, random nonce",KAMPUS_B,25015,0,0.0
+"FF1, same tweak",RS_A,24982,24982,100.0
+"FF1, same tweak",KAMPUS_B,25015,25015,100.0
+"FF1 mode A, per-dataset tweak",RS_A,24982,24982,100.0
+"FF1 mode A, per-dataset tweak",KAMPUS_B,25015,25015,100.0
+"FF1 mode B, per-dataset tweak",RS_A,24982,24982,100.0
+"FF1 mode B, per-dataset tweak",KAMPUS_B,25015,25015,100.0

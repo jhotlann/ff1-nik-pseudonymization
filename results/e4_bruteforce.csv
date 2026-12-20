@@ -1,0 +1,5 @@
+scenario,method,targets,candidates,recovered,recovered_pct,total_seconds,seconds_per_target
+S1 region+birth date+sex known,SHA-256,200,9999,200,100.0,1.7628174999990733,0.008814087499995366
+S1 region+birth date+sex known,HMAC (guessed key),200,9999,0,0.0,13.635513600005652,0.06817756800002826
+S1 region+birth date+sex known,FF1 (guessed key),20,9999,0,0.0,12.667550999991363,0.6333775499995682
+S2 region known (8 processes),SHA-256,208,518608134,208,100.0,126.05542730000161,0.6060357081730847
